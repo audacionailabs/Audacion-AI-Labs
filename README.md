@@ -21,10 +21,12 @@ P.E.A.Q. is a unified post-deployment AI observation architecture composed of fo
 
 ## Publications
 
-| Document | Platform | Identifier | Date |
-|----------|----------|------------|------|
-| The P.E.A.Q. Architecture: A Unified Framework for Post-Deployment AI Observation at Citizen Scale | SSRN | Abstract ID 7021258 | June 29, 2026 |
-| The P.E.A.Q. Architecture (archival deposit) | Zenodo | DOI 10.5281/zenodo.21041659 | June 29, 2026 |
+See the [publications/](publications/) directory for all papers. Each paper has its own folder with the PDF, source, and citation info.
+
+| No. | Document | Platform | Identifier | Date |
+|-----|----------|----------|------------|------|
+| 2026-01 | [The P.E.A.Q. Architecture](publications/2026-01-peaq-architecture/) | SSRN | Abstract ID 7021258 | June 29, 2026 |
+| 2026-01 | The P.E.A.Q. Architecture (archival deposit) | Zenodo | DOI 10.5281/zenodo.21041659 | June 29, 2026 |
 
 ## Research Identifiers
 
